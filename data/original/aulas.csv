@@ -1,0 +1,122 @@
+id,edificio,piso,nombre,etiqueta,tipo,ancho,descripcion,horario,ejemplo
+A1-01,A,1,Área de Recepción,Recepción,Servicio,1.4,Atención inicial a visitantes y aspirantes.,,0
+A1-02,A,1,Dirección General,Dirección General,Oficina,1.5,Oficina de la Dirección General del Instituto.,,0
+A1-03,A,1,Subdirección de Planeación,Planeación,Oficina,1.1,Planeación institucional.,,0
+A1-04,A,1,Servicios Escolares,Servicios Escolares,Servicio,1.3,"Trámites escolares: inscripción, constancias y documentación.",,0
+A1-05,A,1,Departamento de Control Escolar,Control Escolar,Oficina,1.1,Control y registro de la trayectoria académica.,,0
+A1-06,A,1,Cocineta,Cocineta,Servicio,0.6,,,0
+A1-07,A,1,Pasillo del reloj checador,Reloj checador,Servicio,0.6,Acceso al reloj checador del personal.,,0
+A1-08,A,1,Subdirección Administrativa,Sub. Administrativa,Oficina,1.1,Gestión administrativa y de recursos del campus.,,0
+A1-09,A,1,Departamento de Recursos Humanos,Recursos Humanos,Oficina,1.1,Gestión del personal.,,0
+A1-10,A,1,Recursos Materiales e Inventarios,Rec. Materiales,Oficina,1.1,Control de bienes e inventarios.,,0
+A1-11,A,1,Caja,Caja,Servicio,0.8,Pagos y cobros institucionales.,,0
+A1-12,A,1,Contabilidad,Contabilidad,Oficina,1,Registro contable.,,0
+A1-13,A,1,Baños Damas,Baños D.,Sanitarios,0.6,,,0
+A1-14,A,1,Baño Caballeros,Baño C.,Sanitarios,0.6,,,0
+A1-15,A,1,Baño en Dirección,Baño Dir.,Sanitarios,0.5,,,0
+AUD1-01,AUD,1,Auditorio,Auditorio,Auditorio,6,"Sala principal para eventos, ceremonias y conferencias.",,0
+AUD1-02,AUD,1,Caseta de sonido del auditorio,Sonido,Servicio,0.8,,,0
+AUD1-03,AUD,1,Anexo de caseta de sonido,Anexo sonido,Servicio,0.6,,,0
+AUD1-04,AUD,1,Papelería,Papelería,Servicio,1,Papelería y copias.,,0
+B1-01,B,1,Servicio Social y Bolsa de Trabajo,Serv. Social,Oficina,1.2,Gestión del servicio social y vinculación laboral.,,0
+B1-02,B,1,Coordinación de Servicios Extraescolares,Extraescolares,Oficina,1.3,"Actividades deportivas, culturales y cívicas del campus.",,0
+B1-03,B,1,Sala de Recepción de Vinculación,Recepción Vinc.,Sala,1,,,0
+B1-04,B,1,Cubículos,Cubículos,Cubículos,1,,,0
+B1-05,B,1,Cubículo-Bodega,Cub.-Bodega,Servicio,0.7,,,0
+B1-06,B,1,Difusión y Comunicación,Difusión,Oficina,1,Comunicación y difusión institucional.,,0
+B1-07,B,1,Imagen Institucional,Imagen Inst.,Oficina,1,,,0
+B1-08,B,1,División de Vinculación,Div. Vinculación,Oficina,1.2,Relación del Instituto con empresas y organizaciones.,,0
+C1-01,C,1,Centro de Información,Centro de Información,Biblioteca,4,"Acervo, consulta y espacios de estudio.",,0
+C1-02,C,1,Baños Mujeres,Baños M.,Sanitarios,0.8,,,0
+C1-03,C,1,Baño Hombres,Baño H.,Sanitarios,0.8,,,0
+C1-04,C,1,Anexo Baño Caballeros,Anexo,Sanitarios,0.6,,,0
+CAF1-01,CAF,1,Cafetería,Cafetería,Servicio,1,Alimentos y bebidas para la comunidad.,,0
+D1-01,D,1,Centro de Cómputo,Centro de Cómputo,Cómputo,2,Equipos de cómputo de uso general para prácticas y consulta de los alumnos.,Lun a Vie 07:00-19:00 · Uso libre para alumnos,1
+D1-02,D,1,Laboratorio de Informática,Lab. Informática,Cómputo,1.2,"Prácticas de ofimática, software de aplicación y proyectos de las asignaturas de la carrera.",Lun a Vie 07:00-15:00 · Prácticas por grupo y uso libre,1
+D1-03,D,1,Laboratorio de Redes,Lab. Redes,Cómputo,1,"Prácticas de redes de datos: cableado, direccionamiento, enrutamiento y conmutación.",Lun 10:00-12:00 · Redes de computadoras|Mié 12:00-14:00 · Conmutación y enrutamiento|Jue 08:00-10:00 · Administración de servidores,1
+D1-04,D,1,Laboratorio de Idiomas,Lab. Idiomas,Laboratorio,1,Práctica de lengua extranjera con apoyo de recursos multimedia.,Lun a Vie 08:00-16:00 · Inglés (grupos por horario),1
+D1-05,D,1,Departamento de Tecnologías de Información,Depto. TI,Oficina,1,"Soporte, redes y sistemas de información del campus.",,0
+D1-06,D,1,Laboratorio de Base de Datos,Lab. Base de Datos,Cómputo,1,"Diseño, administración y consulta de bases de datos.",Mar 08:00-10:00 · Bases de datos|Jue 12:00-14:00 · Administración de bases de datos|Vie 10:00-12:00 · Taller de SQL,1
+D1-07,D,1,Laboratorio de Programación,Lab. Programación,Cómputo,1.2,"Desarrollo de software: programación estructurada y orientada a objetos, web y móvil.",Lun y Mié 08:00-10:00 · Programación orientada a objetos|Mar y Jue 10:00-12:00 · Estructura de datos|Vie 12:00-14:00 · Taller de desarrollo web,1
+E1-01,E,1,Taller de Usos Múltiples,Taller de Usos Múltiples,Taller,4,Taller general de prácticas para las ingenierías.,,0
+E1-02,E,1,Caseta de Herramientas,Herramientas,Servicio,0.9,Préstamo de herramienta.,,0
+E1-03,E,1,Anexo Servicios Generales,Anexo S. G.,Servicio,0.9,,,0
+E1-04,E,1,Anexo Área de Soldadura,Soldadura,Taller,1.2,,,0
+E1-05,E,1,Anexo Área de Corte y Doblado,Corte y Doblado,Taller,1.2,,,0
+F1-01,F,1,Aula 1F (Laboratorio de Química),1F · Química,Laboratorio,1.3,Prácticas de química.,,0
+F1-02,F,1,Aula 2F (Laboratorio de Diseño),2F · Diseño,Laboratorio,1.3,Diseño asistido y dibujo técnico.,,0
+F1-03,F,1,Aula 3F (Laboratorio de Métodos),3F · Métodos,Laboratorio,1.3,Ingeniería de métodos y estudio del trabajo.,,0
+F1-04,F,1,Aula 4F (Laboratorio de Manufactura),4F · Manufactura,Laboratorio,1.3,Procesos de manufactura.,,0
+F1-05,F,1,Anexo baño alumnos,Anexo,Sanitarios,0.6,,,0
+F1-06,F,1,Baño Hombres,Baño H.,Sanitarios,0.6,,,0
+F1-07,F,1,Baño Mujeres,Baño M.,Sanitarios,0.6,,,0
+G1-01,G,1,Área de usos múltiples,Usos múltiples,Sala,4,Espacio flexible para actividades escolares.,,0
+G1-02,G,1,Cubículo,Cubículo,Cubículos,1,,,0
+H1-01,H,1,Laboratorio de Circuitos Hidráulicos y Neumáticos,Hidráulica y Neumática,Laboratorio,1.4,Prácticas de circuitos hidráulicos y neumáticos.,,0
+H1-02,H,1,Laboratorio de Electrónica,Lab. Electrónica,Laboratorio,1.2,Prácticas de circuitos y sistemas electrónicos.,,0
+H1-03,H,1,Laboratorio de Energía Alterna,Energía Alterna,Laboratorio,1.2,Prácticas con fuentes de energía alterna.,,0
+H1-04,H,1,Aula 12,Aula 12,Aula,1,,,0
+L1-01,L,1,Aula 1,Aula 1,Aula,1,,,0
+L1-02,L,1,Aula 2,Aula 2,Aula,1,,,0
+L1-03,L,1,Aula 3,Aula 3,Aula,1,,,0
+L1-04,L,1,Aula 4,Aula 4,Aula,1,,,0
+L1-05,L,1,Aula 5,Aula 5,Aula,1,,,0
+L1-06,L,1,Aula 6,Aula 6,Aula,1,,,0
+L1-07,L,1,Aula 7,Aula 7,Aula,1,,,0
+L1-08,L,1,Aula 8,Aula 8,Aula,1,,,0
+L1-09,L,1,Aula 9,Aula 9,Aula,1,,,0
+L1-10,L,1,Baño Mujeres,Baño M.,Sanitarios,0.7,,,0
+L1-11,L,1,Baño Hombres y anexo (tableros eléctricos),Baño H.,Sanitarios,0.9,,,0
+L2-01,L,2,Recepción de División Académica,Recepción Div.,Oficina,0.9,,,0
+L2-02,L,2,Jefe de Carrera de Ingeniería Industrial,Jefatura Industrial,Oficina,1.1,Jefatura de la carrera de Ingeniería Industrial.,,0
+L2-03,L,2,División Académica,División Académica,Oficina,1.4,Coordinación académica de las carreras.,,0
+L2-04,L,2,Jefe de Carrera de Ingeniería Electromecánica,Jefatura Electromec.,Oficina,1.1,Jefatura de la carrera de Ingeniería Electromecánica.,,0
+L2-05,L,2,Aula interactiva,Aula interactiva,Aula,1.4,Aula con apoyo tecnológico para clases interactivas.,,0
+L2-06,L,2,Sala de Juntas,Sala de Juntas,Sala,1.2,,,0
+L2-07,L,2,Aula 10,Aula 10,Aula,1,,,0
+L2-08,L,2,Sala de Maestros A (cubículos 1 al 7),Sala Maestros A,Sala,1.2,Cubículos para docentes.,,0
+L2-09,L,2,Sala de Maestros B (cubículos 1 al 7),Sala Maestros B,Sala,1.2,Cubículos para docentes.,,0
+L2-10,L,2,Sala de Maestros C (cubículos 1 al 7),Sala Maestros C,Sala,1.2,Cubículos para docentes.,,0
+L2-11,L,2,Recepción del área académica,Recepción Acad.,Oficina,0.9,,,0
+L2-12,L,2,Desarrollo Académico,Des. Académico,Oficina,1,Formación y actualización docente.,,0
+L2-13,L,2,Subdirección Académica,Sub. Académica,Oficina,1.2,Subdirección Académica.,,0
+L2-14,L,2,Coordinación de Tutorías,Tutorías,Oficina,1,Programa de tutorías para estudiantes.,,0
+L2-15,L,2,Recepción de Sala Ejecutiva,Recepción Ejec.,Oficina,0.8,,,0
+L2-16,L,2,Oficina Ejecutiva,Of. Ejecutiva,Oficina,1,,,0
+L2-17,L,2,Sala Ejecutiva,Sala Ejecutiva,Sala,1.3,,,0
+L2-18,L,2,Baño Mujeres,Baño M.,Sanitarios,0.7,,,0
+L2-19,L,2,Anexo Baño Hombres,Baño H.,Sanitarios,0.7,,,0
+LAB1-01,LAB,1,Laboratorio de Electromecánica,Lab. Electromecánica,Laboratorio,1,"Prácticas de máquinas, sistemas eléctricos y automatización.",,0
+M1-01,M,1,Aula 1M,Aula 1M,Aula,1,,,0
+M1-02,M,1,Aula 2M,Aula 2M,Aula,1,,,0
+M1-03,M,1,Aula 3M,Aula 3M,Aula,1,,,0
+M1-04,M,1,Aula 4M,Aula 4M,Aula,1,,,0
+M1-05,M,1,Aula 5M,Aula 5M,Aula,1,,,0
+M1-06,M,1,Aula 6M,Aula 6M,Aula,1,,,0
+M1-07,M,1,Aula 7M,Aula 7M,Aula,1,,,0
+M1-08,M,1,Servicios Sanitarios Damas,Sanit. D.,Sanitarios,0.7,,,0
+M1-09,M,1,SAID,SAID,Servicio,0.8,Espacio identificado como SAID en el plano.,,0
+M1-10,M,1,Cuarto de Tableros Eléctricos,Tableros,Servicio,0.6,,,0
+M1-11,M,1,Servicios Sanitarios Caballeros,Sanit. C.,Sanitarios,0.7,,,0
+M1-12,M,1,Auditorio M,Auditorio M,Auditorio,3,Auditorio de la planta baja del Edificio M.,,0
+M2-01,M,2,Aula 8M,Aula 8M,Aula,1,,,0
+M2-02,M,2,Aula 9M,Aula 9M,Aula,1,,,0
+M2-03,M,2,Sala de Juntas,Sala de Juntas,Sala,1.2,,,0
+M2-04,M,2,Oficinas A (Recepción),Recepción A,Oficina,0.9,,,0
+M2-05,M,2,Oficinas 1A a 3A,Oficinas 1A-3A,Oficina,1.4,,,0
+M2-06,M,2,Aula 10M,Aula 10M,Aula,1,,,0
+M2-07,M,2,Aula 11M,Aula 11M,Aula,1,,,0
+M2-08,M,2,Servicios Sanitarios Damas,Sanit. D.,Sanitarios,0.7,,,0
+M2-09,M,2,SAID,SAID,Servicio,0.8,Espacio identificado como SAID en el plano.,,0
+M2-10,M,2,Cuarto de Tableros Eléctricos,Tableros,Servicio,0.6,,,0
+M2-11,M,2,Servicios Sanitarios Caballeros,Sanit. C.,Sanitarios,0.7,,,0
+M2-12,M,2,Oficinas B (Recepción),Recepción B,Oficina,0.9,,,0
+M2-13,M,2,Oficinas 1B a 3B,Oficinas 1B-3B,Oficina,1.4,,,0
+M2-14,M,2,Tablero Eléctrico del Transformador,Transformador,Servicio,0.6,,,0
+M2-15,M,2,Cubículos 1A a 8A,Cubículos A,Cubículos,1.2,,,0
+M2-16,M,2,Cubículos 1B a 8B,Cubículos B,Cubículos,1.2,,,0
+SERV1-01,SERV,1,Caseta de Servicios Generales,Caseta,Servicio,1,,,0
+SERV1-02,SERV,1,Almacén 1 de Servicios Generales,Almacén 1,Servicio,1,,,0
+SERV1-03,SERV,1,Almacén 2 de Servicios Generales,Almacén 2,Servicio,1,,,0
+SERV1-04,SERV,1,Bodega Caseta,Bodega,Servicio,0.8,,,0
+SERV1-05,SERV,1,Almacén de Recursos Materiales,Almacén R. M.,Servicio,1,,,0

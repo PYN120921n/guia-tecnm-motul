@@ -1,0 +1,7 @@
+id,nombre,lugar,horario,instructor,descripcion,ejemplo
+EXT-01,Básquetbol,CBAS,"Lun, Mié y Vie 16:00-18:00",Entrenador por definir,Entrenamientos y torneos internos en la cancha de básquetbol.,1
+EXT-02,Fútbol,CDEP,Mar y Jue 16:00-18:00,Entrenador por definir,Práctica y torneos en la cancha deportiva.,1
+EXT-03,Voleibol,CDEP,Lun y Mié 16:00-18:00,Entrenador por definir,Práctica de voleibol en la cancha deportiva.,1
+EXT-04,Ajedrez,G,Vie 14:00-16:00,Instructor por definir,Práctica y torneos de ajedrez en el área de usos múltiples.,1
+EXT-05,Danza y música,AUD,Mar y Jue 15:00-17:00,Instructor por definir,Grupos artísticos que se presentan en el auditorio.,1
+EXT-06,Inscripciones a extraescolares,B,"Lun a Vie, horario por confirmar",Coordinación de Servicios Extraescolares,Informes e inscripciones en la Coordinación de Servicios Extraescolares (Edificio B).,0

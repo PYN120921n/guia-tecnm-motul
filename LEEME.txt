@@ -1,0 +1,26 @@
+GUÍA INTERACTIVA 3D DEL ITS MOTUL — AVANCE: GUÍA VISIBLE + ADMINISTRADOR DEL MAPA
+
+QUÉ HAY AHORA
+- La página principal (/) ya es la guía: portada con Poncho en 3D, maqueta del campus, buscador, panel de información, rutas guiadas por Poncho,
+  minimapa, croquis plano y ayuda. Se ve como las fotos de la versión original, con la paleta del logo del TecNM Motul (dorado).
+- /admin es el editor del mapa: dibuja o mueve edificios, zonas, caminos, árboles, puertas y la entrada en un plano 2D con vista 3D en vivo; sube un
+  croquis y detecta los edificios (o trázalos con la varita mágica); valida, repara y publica.
+- /estado es el tablero de diagnóstico anterior (Supabase, datos).
+
+CÓMO CORRERLO (sin Docker ni Supabase)
+1) Node 22.12 o superior.   2) npm ci   3) npm run dev   4) Abre http://localhost:3000 (guía) y http://localhost:3000/admin (editor).
+- Sin Supabase la guía usa public/mapa-demo.json (mapa original). Lo que publiques en /admin se guarda en data/runtime/mapa.json.
+- Para proteger /admin define ADMIN_PASSWORD (en .env.local). En desarrollo, sin contraseña, queda abierto; en producción sin contraseña, deshabilitado.
+- Con Supabase (opcional): ver README.md (npm run db:start, db:seed) y define SUPABASE_SERVICE_ROLE_KEY para que "Publicar" escriba en la base.
+
+PRIMER USO DEL EDITOR CON UN CROQUIS
+Panel derecho → "Subir croquis" → "Empezar mapa nuevo con este croquis" → "Detectar edificios" (elige Líneas o Colores) → "Agregar todos" →
+ajusta nombres/alturas/colores → "Detectar árboles" → herramienta "Entrada" (N) → "Publicar" (crea puertas y caminos que falten).
+Atajos: V seleccionar · R rectángulo · P polígono · W varita · T árboles · C caminos · D puerta · N entrada · M medir · G rejilla · F encuadrar.
+
+VERIFICACIÓN HONESTA
+- Pasan: tsc --noEmit, eslint --max-warnings=0 y next build. NO se ejecutó la app en un navegador, ni las pruebas (unitarias, BD, E2E), ni Supabase.
+  Por indicación del usuario no se escribieron pruebas nuevas. Espera ajustes en la primera ejecución real (ver docs/AVANCE_SPRINT_2.md).
+
+PARA CONTINUAR EN OTRO CHAT
+Abre docs/PROMPT_CONTINUACION.md: trae el prompt listo, el mapa del código y lo pendiente.

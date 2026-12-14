@@ -1,0 +1,29 @@
+id,nombre,titular,categoria,puesto,area,ubicacion,carrera,horario,descripcion,ejemplo
+ADM-01,Dirección General,,Administrativo,Dirección General,Dirección,A1-02,,"Lun a Vie, horario por confirmar",Titular de la Dirección General del Instituto.,0
+ADM-02,Subdirección de Planeación,,Administrativo,Subdirección de Planeación,Planeación,A1-03,,"Lun a Vie, horario por confirmar",Planeación y evaluación institucional.,0
+ADM-03,Subdirección Administrativa,,Administrativo,Subdirección Administrativa,Administración,A1-08,,"Lun a Vie, horario por confirmar",Gestión administrativa y de recursos.,0
+ADM-04,Servicios Escolares,,Administrativo,Servicios Escolares,Servicios escolares,A1-04,,"Lun a Vie, horario por confirmar",Trámites escolares de estudiantes y aspirantes.,0
+ADM-05,Control Escolar,,Administrativo,Control Escolar,Control escolar,A1-05,,"Lun a Vie, horario por confirmar",Registro y control de la trayectoria académica.,0
+ADM-06,Recursos Humanos,,Administrativo,Recursos Humanos,Recursos humanos,A1-09,,"Lun a Vie, horario por confirmar",Gestión del personal.,0
+ADM-07,Caja,,Administrativo,Caja,Finanzas,A1-11,,"Lun a Vie, horario por confirmar",Pagos institucionales.,0
+ADM-08,Servicio Social y Bolsa de Trabajo,,Administrativo,Servicio Social y Bolsa de Trabajo,Vinculación,B1-01,,"Lun a Vie, horario por confirmar",Asignación de servicio social y vinculación laboral.,0
+ADM-09,Coordinación de Servicios Extraescolares,,Administrativo,Coordinación de Servicios Extraescolares,Extraescolares,B1-02,,"Lun a Vie, horario por confirmar","Actividades deportivas, culturales y cívicas.",0
+ADM-10,División de Vinculación,,Administrativo,División de Vinculación,Vinculación,B1-08,,"Lun a Vie, horario por confirmar",Convenios y relación con el sector productivo.,0
+ADM-11,Difusión y Comunicación,,Administrativo,Difusión y Comunicación,Comunicación,B1-06,,"Lun a Vie, horario por confirmar",Difusión de la oferta educativa y las actividades del campus.,0
+ADM-12,Subdirección Académica,,Administrativo,Subdirección Académica,Académica,L2-13,,"Lun a Vie, horario por confirmar",Coordinación académica del Instituto.,0
+ADM-13,División Académica,,Administrativo,División Académica,Académica,L2-03,,"Lun a Vie, horario por confirmar",Gestión académica de las carreras.,0
+ADM-14,Jefatura de Ingeniería Industrial,,Administrativo,Jefatura de Ingeniería Industrial,Industrial,L2-02,,"Lun a Vie, horario por confirmar",Jefatura de la carrera.,0
+ADM-15,Jefatura de Ingeniería Electromecánica,,Administrativo,Jefatura de Ingeniería Electromecánica,Electromecánica,L2-04,,"Lun a Vie, horario por confirmar",Jefatura de la carrera.,0
+ADM-16,Desarrollo Académico,,Administrativo,Desarrollo Académico,Desarrollo académico,L2-12,,"Lun a Vie, horario por confirmar",Formación y actualización docente.,0
+ADM-17,Coordinación de Tutorías,,Administrativo,Coordinación de Tutorías,Tutorías,L2-14,,"Lun a Vie, horario por confirmar",Acompañamiento tutorial para estudiantes.,0
+ADM-18,Departamento de Tecnologías de Información,,Administrativo,Departamento de Tecnologías de Información,TI,D1-05,,"Lun a Vie, horario por confirmar",Soporte y sistemas del campus.,0
+ADM-19,Centro de Información,,Administrativo,Centro de Información,Biblioteca,C1-01,,"Lun a Vie, horario por confirmar",Biblioteca y servicios de consulta.,0
+ADM-20,Servicios Generales,,Administrativo,Servicios Generales,Mantenimiento,SERV1-01,,"Lun a Vie, horario por confirmar","Mantenimiento, almacenes y vigilancia.",0
+PRO-01,Docente de Programación,,Profesor,Docente,ISC,L2-08,ISC,Lun y Mié 12:00-14:00,"Asignaturas: Programación, estructura de datos. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-02,Docente de Redes de Computadoras,,Profesor,Docente,ISC,L2-08,ISC,Mar y Jue 12:00-14:00,"Asignaturas: Redes de computadoras, conmutación y enrutamiento. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-03,Docente de Bases de Datos,,Profesor,Docente,ISC,L2-09,ISC,Lun y Vie 10:00-12:00,"Asignaturas: Bases de datos, administración de bases de datos. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-04,Docente de Hidráulica y Neumática,,Profesor,Docente,Electromecánica,L2-09,ELM,Mié 10:00-13:00,"Asignaturas: Circuitos hidráulicos y neumáticos, máquinas eléctricas. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-05,Docente de Electrónica Analógica y Digital,,Profesor,Docente,Electrónica,L2-10,ELN,Mar 10:00-13:00,"Asignaturas: Circuitos eléctricos, electrónica digital. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-06,Docente de Energías Renovables,,Profesor,Docente,Energías Renovables,L2-10,ENR,Jue 10:00-13:00,"Asignaturas: Energía solar, eficiencia energética. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-07,Docente de Métodos y Manufactura,,Profesor,Docente,Industrial,L2-08,IND,Vie 12:00-15:00,"Asignaturas: Ingeniería de métodos, procesos de manufactura. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.",1
+PRO-08,Docente de Inglés,,Profesor,Docente,Idiomas,L2-10,,Lun 12:00-14:00,Asignaturas: Inglés técnico y comunicación. Dato de ejemplo: reemplaza nombre y horario en data/personal.csv.,1
