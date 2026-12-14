@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+/*
+ * Identidad visual: sale del logo del TecNM Motul (dorado #9C7814) + neutros cálidos de la misma tonalidad.
+ * Debe coincidir con src/modules/config/paleta.ts (hay una prueba que lo comprueba).
+ */
+@theme {
+  --color-tinta: #221e14;
+  --color-tinta-2: #322c1d;
+  --color-tinta-3: #4a4129;
+  --color-oro: #9c7814;
+  --color-oro-vivo: #d6ae3a;
+  --color-oro-claro: #f0d78a;
+  --color-oro-profundo: #6e5410;
+  --color-papel: #faf6ea;
+  --color-arena: #ede4cc;
+  --color-gris: #756d58;
+  --color-gris-claro: #d8d0bc;
+  --color-verde: #2f7d4e;
+  --color-rojo: #c0462f;
+  --color-azul: #3566aa;
+  --font-sans: "Lato", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-papel);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+}
+
+/* La guía ocupa toda la pantalla y no se desplaza: nada de rebotes ni zoom accidental del navegador. */
+body.guia {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+/* Foco visible y consistente (teclado y lector de pantalla). */
+:focus-visible {
+  outline: 3px solid var(--color-oro-claro);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.sobre-claro :focus-visible {
+  outline-color: var(--color-oro-profundo);
+}
+
+/* Cielo de la maqueta (detrás del lienzo 3D transparente). */
+.cielo {
+  background: linear-gradient(180deg, #9cc0d1 0%, #bcd5dd 52%, #e3ebea 100%);
+}
+
+.cielo-oscuro {
+  background: radial-gradient(120% 90% at 50% 0%, #3a3322 0%, #221e14 70%);
+}
+
+/* ── Etiquetas flotantes sobre la maqueta (se posicionan por JS con transform) ───────────────── */
+.etiquetas-capa {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+
+.etiqueta {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  padding: 3px 9px 4px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+  background: rgb(34 30 20 / 0.86);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.28);
+  will-change: transform;
+  visibility: hidden;
+  transition: background-color 0.18s, color 0.18s;
+}
+
+.etiqueta[data-visible="1"] {
+  visibility: visible;
+}
+
+.etiqueta-zona {
+  background: rgb(50 44 29 / 0.8);
+  font-weight: 400;
+  font-size: 12.5px;
+}
+
+.etiqueta-entrada {
+  background: var(--color-oro-vivo);
+  color: var(--color-tinta);
+}
+
+.etiqueta-espacio {
+  font-size: 11.5px;
+  padding: 2px 7px 3px;
+  background: rgb(34 30 20 / 0.78);
+}
+
+.etiqueta-activa {
+  background: var(--color-oro-vivo);
+  color: var(--color-tinta);
+}
+
+.etiqueta-globo {
+  background: #fffdf5;
+  color: var(--color-tinta);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 9px 14px;
+  max-width: 240px;
+  white-space: normal;
+  text-align: center;
+  border-radius: 14px;
+  border: 2px solid var(--color-oro-vivo);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.3);
+}
+
+/* ── Diálogos nativos (<dialog>) ───────────────────────────────────────────────────────────── */
+dialog.modal {
+  border: 0;
+  padding: 0;
+  max-width: min(1040px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  background: transparent;
+  color: inherit;
+  overflow: visible;
+}
+
+dialog.modal::backdrop {
+  background: rgb(20 17 10 / 0.7);
+  backdrop-filter: blur(3px);
+}
+
+dialog.modal[open] {
+  animation: entra-modal 0.22s ease-out;
+}
+
+@keyframes entra-modal {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── Barras de desplazamiento discretas ────────────────────────────────────────────────────── */
+.scroll-fino {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(214 174 58 / 0.55) transparent;
+}
+
+.scroll-fino::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scroll-fino::-webkit-scrollbar-thumb {
+  background: rgb(214 174 58 / 0.5);
+  border-radius: 8px;
+}
+
+/* ── Editor ────────────────────────────────────────────────────────────────────────────────── */
+.lienzo-editor {
+  touch-action: none;
+}
+
+/* Sin selección de texto ni menú táctil en la superficie de la guía (kioscos y celulares). */
+.superficie-guia {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .etiqueta {
+    border: 1px solid CanvasText;
+  }
+}
