@@ -6,6 +6,9 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 const config: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  typescript: {
+    tsconfigPath: "./tsconfig.build.json",
+  },
   async headers() {
     // Cabeceras básicas. La CSP estricta (con nonces) se añade en el Sprint 6.
     return [
